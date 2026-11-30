@@ -15,6 +15,41 @@
       "id": "lab",
       "name": "DD Lab",
       "package": ""
+    },
+    {
+      "id": "atelier",
+      "name": "Widgets Hub - Atelier Instruments",
+      "package": "at.dd.widgets"
+    },
+    {
+      "id": "bento",
+      "name": "Widgets Hub - Bento Tiles",
+      "package": "bt.dd.widgets"
+    },
+    {
+      "id": "brutal",
+      "name": "Widgets Hub - Mono Brutal",
+      "package": "br.dd.widgets"
+    },
+    {
+      "id": "clay",
+      "name": "Widgets Hub - Soft Clay",
+      "package": "cl.dd.widgets"
+    },
+    {
+      "id": "cockpit",
+      "name": "Widgets Hub - Cockpit",
+      "package": "ck.dd.widgets"
+    },
+    {
+      "id": "island",
+      "name": "Widgets Hub - Island",
+      "package": "is.dd.widgets"
+    },
+    {
+      "id": "iso",
+      "name": "Widgets Hub - Isometric Blocks",
+      "package": "ib.dd.widgets"
     }
   ]
 }

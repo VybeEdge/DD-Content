@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "name": "Widgets Hub - Atelier Instruments",
+  "package": "at.dd.widgets",
+  "author": "By Purvesh Shinde",
+  "logo": "logo.png",
+  "links": {},
+  "share": {},
+  "walls": {
+    "enabled": false
+  },
+  "monetization": {
+    "ads": false,
+    "default_access": "free",
+    "access": {}
+  }
+}
