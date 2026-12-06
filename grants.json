@@ -50,5 +50,14 @@
     ],
     "until": 0,
     "added": 1796456704768
+  },
+  {
+    "h": "acddc991ee75111ccf3ec842b468cf387c8c264ce02911638b21f49876e4503d",
+    "type": "grant",
+    "apps": [
+      "aurora"
+    ],
+    "until": 0,
+    "added": 1796586930160
   }
 ]
