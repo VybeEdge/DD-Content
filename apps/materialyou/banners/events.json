@@ -11,14 +11,25 @@
     "added": 1795149650681
   },
   {
-    "id": "bq8r3tmz4",
-    "image": "banners/bq8r3tmz4.jpg",
+    "id": "bm8e10w01",
+    "image": "banners/bm8e10w01.jpg",
     "link": "",
     "start": 0,
     "end": 0,
     "hidden": false,
-    "title": "",
-    "widgets": [],
-    "added": 1795627464554
+    "title": "10 new widgets",
+    "widgets": [
+      "material-e151",
+      "material-e152",
+      "material-e153",
+      "material-e154",
+      "material-e155",
+      "material-e156",
+      "material-e157",
+      "material-e158",
+      "material-e159",
+      "material-e160"
+    ],
+    "added": 1796788325200
   }
 ]
