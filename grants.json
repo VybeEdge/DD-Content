@@ -68,5 +68,14 @@
     ],
     "until": 0,
     "added": 1796959853086
+  },
+  {
+    "h": "076f2a4efc147b8c76af38e5f9ae2f8f584f90dffe85255721dc3842949d57cb",
+    "type": "grant",
+    "apps": [
+      "capsule"
+    ],
+    "until": 0,
+    "added": 1797444419316
   }
 ]
