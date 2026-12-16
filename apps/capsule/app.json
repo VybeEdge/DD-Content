@@ -4,7 +4,9 @@
   "package": "is.dd.widgets",
   "author": "By Purvesh Shinde",
   "logo": "logo.png",
-  "links": {},
+  "links": {
+    "telegram": "https://t.me/DroidDecor"
+  },
   "share": {},
   "walls": {
     "enabled": false
@@ -315,5 +317,14 @@
       "capsule-cs291": "free"
     }
   },
-  "updated": 1797225225626
+  "updated": 1797444246776,
+  "publisher": {
+    "name": "Wigebox",
+    "description": "App Publisher",
+    "follow": {
+      "label": "Follow me",
+      "url": "https://linktr.ee/Wigebox",
+      "icon": "link"
+    }
+  }
 }

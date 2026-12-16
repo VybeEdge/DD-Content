@@ -3,8 +3,10 @@
   "name": "Widget Hub : Aurora Glass",
   "package": "",
   "author": "VybeEdge",
-  "updated": 1797225225626,
-  "links": {},
+  "updated": 1797444246776,
+  "links": {
+    "telegram": "https://t.me/DroidDecor"
+  },
   "share": {},
   "walls": {
     "enabled": true
@@ -466,5 +468,6 @@
       "aurora-ag300": "premium"
     },
     "default_access": "premium"
-  }
+  },
+  "logo": "logo.png"
 }
