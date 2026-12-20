@@ -1,7 +1,7 @@
 [
   {
     "id": "palette-studio",
-    "image": "banners\/palette-studio.png",
+    "image": "banners/palette-studio.png",
     "link": "https://play.google.com/store/apps/details?id=com.palettestudioo.app",
     "start": 0,
     "end": 4102444800000,
@@ -10,11 +10,20 @@
   },
   {
     "id": "walley",
-    "image": "banners\/walley.webp",
+    "image": "banners/walley.webp",
     "link": "https://play.google.com/store/apps/details?id=com.walley.ai.wallpapers",
     "start": 0,
     "end": 4102444800000,
     "hidden": false,
     "title": "Walley"
+  },
+  {
+    "id": "material-you-coming-soon",
+    "image": "banners\/material-you-coming-soon.jpg",
+    "link": "",
+    "start": 0,
+    "end": 4102444800000,
+    "hidden": false,
+    "title": "Material You - Coming soon"
   }
 ]
