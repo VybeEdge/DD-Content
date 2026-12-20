@@ -3,7 +3,7 @@
   "name": "Widget Hub : Aurora Glass",
   "package": "",
   "author": "VybeEdge",
-  "updated": 1797582351924,
+  "updated": 1797789842754,
   "links": {
     "telegram": "https://t.me/DroidDecor"
   },
@@ -468,5 +468,19 @@
       "aurora-ag101": "premium"
     },
     "default_access": "premium"
+  },
+  "about": {
+    "banners": [
+      {
+        "id": "palette-studio",
+        "image": "about/palette-studio.png",
+        "url": "https://play.google.com/store/apps/details?id=com.palettestudioo.app"
+      },
+      {
+        "id": "walley",
+        "image": "about/walley.webp",
+        "url": "https://play.google.com/store/apps/details?id=com.walley.ai.wallpapers"
+      }
+    ]
   }
 }
