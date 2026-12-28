@@ -1,17 +1,39 @@
 {
-  "schema": 1,
-  "name": "Widgets Hub - Bento Tiles",
-  "package": "bt.dd.widgets",
-  "author": "By Purvesh Shinde",
-  "logo": "logo.png",
-  "links": {},
-  "share": {},
-  "walls": {
-    "enabled": false
+ "name": "Widgets Hub - Bento",
+ "package": "bento.wigebox.widgets",
+ "author": "By Wigebox",
+ "logo": "logo.png",
+ "links": {
+  "play_dev": "https://play.google.com/store/apps/dev?id=7382199386246853173",
+  "privacy": "https://vybeedge.github.io/DD-Content/privacy/bento.html"
+ },
+ "share": {
+  "widget": "Look at {widget} from {app} – it's on my home screen! Try it: {link}",
+  "app": "I'm using {app} for my home screen – {count} bento widgets. Give it a try: {link}"
+ },
+ "credits": [
+  {
+   "name": "Wigebox",
+   "role": "App Publisher",
+   "desc": "",
+   "image": "https://pbs.twimg.com/profile_images/2071420616683757568/4_1TrTon_200x200.jpg",
+   "links": {
+    "follow": "https://linktr.ee/Wigebox"
+   }
   },
-  "monetization": {
-    "ads": false,
-    "default_access": "free",
-    "access": {}
+  {
+   "name": "Purvesh Shinde",
+   "role": "Widgets Designer & Developer",
+   "desc": "",
+   "image": "https://raw.githubusercontent.com/VybeEdge/DD-Content/main/apps/bento/credits/purvesh.png",
+   "links": {
+    "x": "https://twitter.com/DroidDecor",
+    "instagram": "https://instagram.com/DroidDecor",
+    "telegram": "https://t.me/DroidDecor"
+   }
   }
+ ],
+ "walls": {
+  "enabled": false
+ }
 }

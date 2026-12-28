@@ -23,8 +23,8 @@
     },
     {
       "id": "bento",
-      "name": "Widgets Hub - Bento Tiles",
-      "package": "bt.dd.widgets"
+      "name": "Widgets Hub - Bento",
+      "package": "bento.wigebox.widgets"
     },
     {
       "id": "brutal",
