@@ -11,5 +11,31 @@
     ],
     "start": 1796788325200,
     "end": 1797393125200
+  },
+  {
+    "id": "aurora-upd1-notify",
+    "title": "10 new Aurora Glass widgets",
+    "text": "AG301 to AG310 are here. Tap to see them.",
+    "image": "",
+    "link": "",
+    "widget": "",
+    "apps": [
+      "aurora"
+    ],
+    "start": 1798636559491,
+    "end": 1799241359491
+  },
+  {
+    "id": "aurora-upd2-notify",
+    "title": "10 more Aurora Glass widgets",
+    "text": "AG311 to AG320 are here. Tap to see them.",
+    "image": "",
+    "link": "",
+    "widget": "",
+    "apps": [
+      "aurora"
+    ],
+    "start": 1799389800000,
+    "end": 1799994600000
   }
 ]
