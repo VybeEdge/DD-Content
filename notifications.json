@@ -11,5 +11,31 @@
     ],
     "start": 1796788325200,
     "end": 1797393125200
+  },
+  {
+    "id": "aurora-pstudio-notify",
+    "title": "Palette Studio",
+    "text": "Palette Studio is now featured. Tap to open it on Google Play.",
+    "image": "notify/aurora-pstudio-notify.png",
+    "link": "https://play.google.com/store/apps/details?id=com.palettestudioo.app",
+    "widget": "",
+    "apps": [
+      "aurora"
+    ],
+    "start": 1798636487795,
+    "end": 1799241287795
+  },
+  {
+    "id": "aurora-walley-notify",
+    "title": "Walley",
+    "text": "Walley is now featured. Tap to open it on Google Play.",
+    "image": "notify/aurora-walley-notify.webp",
+    "link": "https://play.google.com/store/apps/details?id=com.walley.ai.wallpapers",
+    "widget": "",
+    "apps": [
+      "aurora"
+    ],
+    "start": 1798636487795,
+    "end": 1799241287795
   }
 ]
